@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ETERNALS SMP | Minecraft Server</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="logo">ETERNALS SMP</div>
+
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#server">Server</a>
+            <a href="#tournaments">Tournaments</a>
+            <a href="#videos">Videos</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#community">Discord</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header class="hero" id="home">
+
+        <div class="slideshow" id="slideshow">
+            <img src="images/slide1.png" class="slide active" alt="Minecraft world">
+        </div>
+
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+            <div class="tag">✦ YOUR WORLD. YOUR STORY. ✦</div>
+
+            <h1>
+                ENTER THE<br>
+                <span>ETERNALS</span>
+            </h1>
+
+            <p>
+                Explore a world full of adventures, build your empire,
+                challenge other players and create unforgettable memories.
+                Your journey begins here.
+            </p>
+
+            <div class="buttons">
+                <a href="#server" class="btn primary">JOIN SERVER</a>
+                <a href="#community" class="btn secondary">JOIN DISCORD</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SERVER -->
+    <section id="server">
+        <h2 class="section-title">JOIN OUR <span>SERVER</span></h2>
+        <p class="section-subtitle">Your adventure is just one click away.</p>
+
+        <div class="server-box">
+            <h2>ETERNALS SMP</h2>
+            <p>Java & Bedrock Edition Supported</p>
+
+            <div class="ip-box">
+                <code id="serverIP">Eternals-smp.aternos.me</code>
+                <button onclick="copyIP()">COPY IP</button>
+            </div>
+
+            <p>Port: <span>55627</span></p>
+            <p id="copyMessage"></p>
+        </div>
+    </section>
+
+    <!-- TOURNAMENTS -->
+    <section id="tournaments">
+        <h2 class="section-title">LATEST <span>TOURNAMENTS</span></h2>
+        <p class="section-subtitle">Compete, prove yourself and become a champion.</p>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="images/tournament1.jpg" alt="PvP tournament">
+                <div class="card-content">
+                    <h3>PVP CHAMPIONSHIP</h3>
+                    <p>Challenge the strongest warriors in our server.</p>
+                    <a href="https://discord.gg/2JExghAaA">VIEW DETAILS →</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/tournament2.jpg" alt="Building contest">
+                <div class="card-content">
+                    <h3>BUILDING CONTEST</h3>
+                    <p>Show your creativity and compete with other builders.</p>
+                    <a href="https://discord.gg/2JExghAaA">VIEW DETAILS →</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="images/tournament3.jpg" alt="Survival event">
+                <div class="card-content">
+                    <h3>SURVIVAL EVENT</h3>
+                    <p>Test your survival skills in an exciting challenge.</p>
+                    <a href="https://discord.gg/2JExghAaA">VIEW DETAILS →</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- VIDEOS & LIVE STREAMS -->
+    <section id="videos">
+        <h2 class="section-title">VIDEOS & <span>LIVE STREAMS</span></h2>
+        <p class="section-subtitle">Watch our latest adventures.</p>
+
+        <div class="cards">
+
+            <div class="card">
+                <iframe src="https://www.youtube.com/embed/ZiA0im8bjSk?si=eiGLjfwG-84t6_1A" title="Latest video"
+                    allowfullscreen>
+                </iframe>
+
+                <div class="card-content">
+                    <h3>LATEST VIDEO</h3>
+                    <p>Watch our newest Minecraft adventure.</p>
+                    <a href="https://www.youtube.com/live/ZiA0im8bjSk?si=M3k_oaejY4UTMW8H">WATCH MORE →</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <iframe src="https://www.youtube.com/embed/_OLJq27Q2hs?si=r18bSBd_Qf2QaGCn" title="Live stream"
+                    allowfullscreen>
+                </iframe>
+
+                <div class="card-content">
+                    <h3>LIVE STREAM</h3>
+                    <p>Watch live gameplay and server events.</p>
+                    <a href="https://www.youtube.com/live/_OLJq27Q2hs?si=sbn-4vML5mJ9Qztn">WATCH LIVE →</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery">
+        <h2 class="section-title">SERVER <span>GALLERY</span></h2>
+        <p class="section-subtitle">Beautiful moments from our Minecraft world.</p>
+
+        <div class="gallery">
+            <div class="gallery-item"><img src="images/image1.png" alt="Minecraft build"></div>
+            <div class="gallery-item"><img src="images/image2.png" alt="Minecraft landscape"></div>
+            <div class="gallery-item"><img src="images/image3.png" alt="Minecraft castle"></div>
+            <div class="gallery-item"><img src="images/image4.png" alt="Minecraft adventure"></div>
+        </div>
+    </section>
+
+
+    <!-- VIDEO RECORDINGS -->
+    <section id="recordings">
+
+        <h2 class="section-title">
+            VIDEO <span>RECORDINGS</span>
+        </h2>
+
+        <p class="section-subtitle">
+            Relive the best moments from our Minecraft world.
+        </p>
+
+        <div class="video-gallery">
+
+            <!-- VIDEO 1 -->
+            <div class="video-card" onclick="openVideo('videos/recording1.mp4')">
+
+                <div class="video-thumbnail">
+                    <video src="videos/recording1.mp4" preload="metadata"></video>
+
+                    <div class="play-button">▶</div>
+                </div>
+
+                <div class="video-info">
+                    <h3>THE UNKNOWN</h3>
+                    <p>Our mysterious Minecraft adventure.</p>
+                </div>
+            </div>
+
+            <!-- VIDEO 2 -->
+            <div class="video-card" onclick="openVideo('videos/recording2.mp4')">
+
+                <div class="video-thumbnail">
+                    <video src="videos/recording2.mp4" preload="metadata"></video>
+
+                    <div class="play-button">▶</div>
+                </div>
+
+                <div class="video-info">
+                    <h3>SERVER ADVENTURE</h3>
+                    <p>Exploring the world with friends.</p>
+                </div>
+            </div>
+
+            <!-- VIDEO 3 -->
+            <div class="video-card" onclick="openVideo('videos/recording3.mp4')">
+
+                <div class="video-thumbnail">
+                    <video src="videos/recording3.mp4" preload="metadata"></video>
+
+                    <div class="play-button">▶</div>
+                </div>
+
+                <div class="video-info">
+                    <h3>EPIC MOMENTS</h3>
+                    <p>Some unforgettable server moments.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- VIDEO POPUP PLAYER -->
+    <div class="video-modal" id="videoModal">
+
+        <button class="close-video" onclick="closeVideo()">✕</button>
+
+        <video id="mainVideo" controls autoplay></video>
+
+    </div>
+
+
+    <!-- DISCORD -->
+    <section id="community">
+        <div class="social">
+            <h2 class="section-title">JOIN OUR <span>COMMUNITY</span></h2>
+
+            <p>
+                Meet players, participate in events, get updates
+                and become part of our Minecraft community.
+            </p>
+
+            <a href="https://discord.gg/2JExghAaA" class="btn primary">
+                JOIN OUR DISCORD
+            </a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 <span>ETERNALS SMP</span>. All Rights Reserved.</p>
+        <p>Made for Minecraft players ❤️</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
