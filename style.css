@@ -606,3 +606,27 @@ footer p + p {
         height: 220px;
     }
 }
+
+
+/* FIX VIDEO THUMBNAIL SIZE */
+
+.video-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.video-thumbnail a {
+    display: block;
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.video-thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
